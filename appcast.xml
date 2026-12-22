@@ -7,12 +7,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>EasyTranslatorNextHost</title>
         <item>
             <title>1.0.1</title>
-            <pubDate>Tue, 22 Dec 2026 16:07:46 +0800</pubDate>
+            <pubDate>Tue, 22 Dec 2026 18:47:55 +0800</pubDate>
             <sparkle:version>14</sparkle:version>
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<h2>EasyTranslator 1.0.1 build14</h2>
+<p>发布于 2026-12-22 18:47（北京时间）</p>
 <ul>
 <li>Apple 本机翻译提供高保真开关，可从设置或浮窗工具栏快速切换。</li>
 <li>富文本逐句更新译文，尽早呈现首句并保留原有样式与段落结构。</li>
@@ -111,6 +112,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: mmwjw5j5U9AfuuTRAfGoih6BG3Mk8Mc5yvF0ORtXfY8kLJ0Dpkgafp4l1h2nTWyNkDZOEIW3tPXGwsys3xw7Bw==
-length: 8319
+edSignature: mei9zi0jqvt3BISNz3kbdp+PunvYARaUDBrRQ1m4iFD/9+OcG0cGXCq5zyL0NTE2BIwIF67NeDSfC9TCVbVgAA==
+length: 8371
 -->
